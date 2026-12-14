@@ -8,10 +8,7 @@
 
 Open a folder and its contents appear in the next column. Your path stays on screen, so you can jump from one album to another, move a file up two levels, or open a different branch with a click.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="images/music-dark.png">
-  <img src="images/music-light.png" alt="Foldera showing an artist, their albums and the tracks on Glass Skies in three adjacent columns. A note sits beneath the selected track.">
-</picture>
+![Foldera in the light theme with blue accents, showing an artist, albums and tracks in three columns and a note beneath the selected track.](images/music-light.png)
 
 ## Get started
 
