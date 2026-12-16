@@ -1,79 +1,111 @@
-<p align="center"><img src="images/foldera.png" width="76" alt=""></p>
+<p align="center"><img src="images/foldera.png" width="80" alt=""></p>
 <h1 align="center">Foldera</h1>
-<p align="center"><strong>A Windows 11 file manager that keeps your folders side by side.</strong></p>
+<p align="center"><strong>A Windows file explorer for people who move fast.</strong></p>
+
+You're six folders deep. The file you need is right in front of you. The folder it belongs in is three levels back.
+
+In Foldera, that's **one drag**. Its **cascading columns** keep the folders you came through open side by side. You can switch branches, copy a file or search every subfolder without retracing your steps.
+
+<p align="center"><strong>Lightweight and responsive</strong> &nbsp; · &nbsp; Native Windows 11 &nbsp; · &nbsp; Keyboard and hover navigation</p>
 
 <p align="center">
-  <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-x64.zip"><strong>Download for Intel &amp; AMD</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-arm64.zip"><strong>Download for ARM64</strong></a>
+  <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-x64.zip"><strong>Download for Intel &amp; AMD · x64</strong></a> &nbsp; &nbsp; &nbsp;
+  <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-arm64.zip"><strong>Download for Windows on Arm · ARM64</strong></a>
 </p>
 <p align="center"><sub>Portable ZIP &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/anssariworks/foldera/releases/latest">Release notes and checksums</a></sub></p>
 
-![Foldera in light mode. Three columns show an artist, their albums and the tracks on Glass Skies. A note sits below the selected track.](images/music-light.png)
+![Foldera in light mode with a blue accent. Midnight Atlas, Studio albums and Glass Skies sit side by side. Northern Lights is selected, with a note below the track list.](images/music-light.png)
 
-## Keep your place
+Hold <kbd>Ctrl</kbd> and drag *Northern Lights* from the right column onto *Remixes* on the left. You've copied a track two levels back and you're still in *Glass Skies*. Want to browse *Echo Park* next? It's right there in the middle.
 
-Open a folder and its contents appear one column to the right. In the example above, you can switch albums by clicking **Echo Park** in the middle column. Or drag a track straight into **Remixes**, two levels back. The rest of the library stays in view.
+## Why cascading columns?
 
-Want to keep both albums open? **Ctrl-click** a folder to open it in a background tab. You can drop files onto the tab without switching to it.
+Every folder you open adds a column on the right. The folders on the left stay interactive. Sort one by **Newest** and another by **A–Z**. Foldera remembers both. Open a folder full of images and it can expand into a wide thumbnail gallery.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### More room on a small screen
+### Collapsible columns
 
-Fold the parent folders into narrow strips. Hover over one to expand it, or press <kbd>Ctrl</kbd> + <kbd>←</kbd> to move back a column.
+On a small screen, collapse inactive columns into vertical tabs. Hover to expand one instantly. You can also turn on **Open folders on hover** and give it a separate delay.
 
-<img src="images/folded.png" alt="Three parent folders folded into vertical strips beside an open track list.">
+[![Three collapsed parent columns beside the expanded Glass Skies track list.](images/folded.png)](images/folded.png)
 
 </td>
 <td width="50%" valign="top">
 
-### Find a file by the part you remember
+### Search as a column
 
-Search for <strong>light</strong> to find an album and two tracks across several folders. Choose <strong>Show in folder</strong> to see the files around a match.
+Remember one word? Press <kbd>Ctrl</kbd> + <kbd>F</kbd> and search **All levels**. Here, *light* finds an album and four tracks across three folders. Press <kbd>Esc</kbd> to return to your selection.
 
-<img src="images/search.png" alt="Searching the Midnight Atlas library for light finds Last Light, First Light and Northern Lights.">
+[![Recursive search for light shows five results alongside the original list of albums.](images/search.png)](images/search.png)
 
 </td>
 </tr>
 </table>
 
-## Pick up where you left off
+### Lightweight and responsive
 
-- **Home** keeps pinned files, recent folders, frequently opened files and notes together. Select a file to jot down a reminder without changing the file itself.
-- **Each folder remembers its own sort order.** Keep an album alphabetical and Downloads newest first. Image folders can open as a wide thumbnail gallery.
-- **Quick Picker** brings your tabs to an Open or Upload dialog. Enable it in **Preferences → Windows integration**, keep Foldera running and press **Ctrl + Alt + P** in a compatible dialog. Choose files in Foldera, then confirm in the original window.
-- **OneDrive** status sits beside the date. Hover for details, or use **Share** to open OneDrive sharing when its Windows extension is available.
+Foldera only builds the rows it needs around the visible part of a long list. In a folder with **10,000 files**, it had **13 rows** ready to display after scrolling to file 7,001. Switching between two loaded columns took **under 6 ms** at the median in two runs on a Surface Laptop.
+
+<details>
+<summary>How we measured that</summary>
+
+We tested the 2.9.1 ARM64 download on a Surface Laptop 7th Edition with a Snapdragon X Elite, using a 1280 × 760 window. The row count measures Windows UI controls. Foldera still reads the directory listing.
+
+For the column test, we opened ten nested folders with 60 local files each. After 12 warm-up switches, we alternated between the last two columns 64 times per run with column animations off. Median activation and layout times were 5.19 ms and 5.67 ms. These timings exclude loading a new directory, the hover delay and drawing the frame on screen.
+
+</details>
+
+## Tomorrow, pick up at the same file
+
+Open **Continue working** on the **Bento Home** dashboard and choose *Glass Skies*. Foldera restores your columns, scroll positions and selection. The note about the guitar at 1:42 is still attached to *Northern Lights*.
+
+![Bento Home shows three saved work sessions, pinned files, most visited files, recent folders, two file notes and activity from the last seven days.](images/home.png)
+
+Pin individual files to Home and folders to the sidebar. Use **Arrange** to move tiles or give one more room. Prefer a different layout? **Sections** and **Split** are in Preferences, along with colour themes, custom accents and column outlines.
+
+## Take your tabs into an upload dialog
+
+You just found the file. Then you click *Upload* and Windows opens Downloads.
+
+With **Quick Picker**, press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> in a compatible Open or Upload dialog. Choose a file from your Foldera tabs, then confirm in the original dialog. Enable it under **Preferences → Windows integration** and keep Foldera running.
+
+That same panel lets you add **Open in Foldera** to the Windows context menu, set Foldera as the default for folders or map **Win + E** through PowerToys. For OneDrive files, hover over the sync icon beside the date or click **Share** to use OneDrive's sharing window when its Windows extension is available.
 
 ## Get started
 
-1. Download **x64** for Intel or AMD, or **ARM64** for Snapdragon and other Windows on Arm PCs. If unsure, check **Settings → System → About → System type**.
-2. Right-click the ZIP, choose **Extract All** and open **Foldera.exe**. Keep the extracted files together. The runtime is included. Foldera is unsigned, so Windows may show a publisher warning.
-3. Choose a folder in the sidebar. Double-click a folder or press **→** to open the next column. To try the narrow strips above, open **Preferences → Layout** and enable **Collapse inactive columns into vertical tabs**.
+1. Download **x64** for Intel or AMD, or **ARM64** for Snapdragon and other Windows on Arm PCs. Check **Settings → System → About → System type** if you're unsure.
+2. Right-click the ZIP, choose **Extract All** and run **Foldera.exe**. Keep the extracted files together. The runtime is included. Foldera is unsigned, so Windows may show a publisher warning.
+3. Choose a folder in the sidebar and press <kbd>→</kbd> on a subfolder. For instant expansion, go to **Preferences → Layout**, enable **Collapse inactive columns into vertical tabs**, set **Hover delay** to **Instant** and leave column animation off.
 
 <details>
-<summary><strong>Shortcuts worth knowing</strong></summary>
+<summary><strong>Shortcuts for fast navigation</strong></summary>
 
-| To do this | Use |
+| Action | Shortcut |
 | --- | --- |
-| Filter the current folder or search all levels | Ctrl + F |
-| Enter a path | Ctrl + L |
-| Move between columns | Ctrl + ← or → |
+| Enter a folder or return to its parent | → or ← |
+| Move between open columns | Ctrl + → or Ctrl + ← |
 | Go up one folder | Backspace |
+| Filter this folder or search all levels | Ctrl + F |
+| Enter a path | Ctrl + L |
 | Open a folder in a background tab | Ctrl-click or middle-click the folder |
-| Close a tab / reopen the last closed tab | Middle-click the tab / Ctrl + Shift + T |
-| Copy instead of moving while dragging | Hold Ctrl |
-| Undo a supported Foldera file operation | Ctrl + Z |
+| Close a tab or reopen the last one | Middle-click the tab or Ctrl + Shift + T |
+| Copy while dragging | Hold Ctrl |
+| Undo a supported file operation in this session | Ctrl + Z |
+| Scroll across columns | Shift + mouse wheel |
 
 </details>
 
 <details>
-<summary><strong>Updates, Windows integration and local data</strong></summary>
+<summary><strong>Updates and local data</strong></summary>
 
-Close Foldera and extract the latest ZIP into a new folder. If you enabled folder-opening or Win + E integration, disable it in the old copy first and re-enable it from the new location. Win + E uses PowerToys Keyboard Manager.
+Foldera automatically checks GitHub for new releases. **Update available** opens the release page. You decide when to download and install. Change this under **Preferences → Updates**.
 
-Foldera stores preferences and browsing history in `%LOCALAPPDATA%\Foldera\workspace.json` and file notes in `notes.json` alongside it. Both are plain text. Back up your notes before changing PCs. Moving a file outside Foldera can break its link to a note.
+Before moving the app, disable any folder-opening, context menu or Win + E integration in the old copy. Close Foldera, extract the new ZIP into a fresh folder and re-enable your integrations there.
+
+Preferences and browsing history live in `%LOCALAPPDATA%\Foldera\workspace.json`. File notes live in `notes.json` alongside it. Both are plain text. Back up your notes before changing PCs. Moving a file outside Foldera can break its link to a note.
 
 </details>
 
@@ -81,4 +113,4 @@ Foldera stores preferences and browsing history in `%LOCALAPPDATA%\Foldera\works
 
 [Report a bug or suggest a feature](https://github.com/anssariworks/foldera/issues/new/choose) · Please remove private paths and notes from screenshots.
 
-This repository hosts downloads and feedback. Foldera’s source is private. For the app, use the **Foldera-win** ZIPs above. GitHub’s source archives contain this page and its images.
+This repository hosts downloads and feedback. Foldera's source is private. Use the **Foldera-win** ZIPs for the app. GitHub's automatic source archives contain the public page and its images.
