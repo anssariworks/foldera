@@ -19,82 +19,82 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>Collapsible columns</h3>
+<a href="images/cascading.png"><img src="images/cascading.png" width="100%" alt="Four open columns show the path from Dream pop through Midnight Atlas and Studio albums to the tracks in Glass Skies."></a>
+<h3>Cascading columns</h3>
 <ul>
+<li>Open a folder and its contents appear on the right.</li>
 <li>Columns resize automatically to fit filenames.</li>
-<li>Dates tuck under names in narrow columns.</li>
-<li>Collapse parent folders and hover to expand them.</li>
+<li>Collapse parent columns into tabs. Hover to expand them.</li>
 </ul>
-<a href="images/folded.png"><img src="images/folded.png" width="100%" alt="Three parent folders folded into vertical tabs beside the tracks in Glass Skies."></a>
 </td>
 <td width="50%" valign="top">
+<a href="images/responsive.png"><img src="images/responsive.png" width="100%" alt="Foldera showing files around number 7,000 in a folder of 10,000 transcripts."></a>
 <h3>Lightweight and responsive</h3>
 <ul>
 <li>Scroll through long lists. Foldera draws only nearby rows.</li>
-<li>In our 10,000-file test, it needed just 10 row controls.</li>
+<li>Foldera used just 24 row controls for the 10,000 files shown here.</li>
 <li>Switch columns instantly with animations off.</li>
 </ul>
-<a href="images/responsive.png"><img src="images/responsive.png" width="100%" alt="Foldera showing files around number 7,000 in a folder of 10,000 transcripts."></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="images/custom.png"><img src="images/custom.png" width="100%" alt="The main colour picker with light and dark shades and a custom hex colour."></a>
 <h3>Broadly customisable</h3>
 <ul>
 <li>Pick a main colour and a separate accent.</li>
 <li>Choose rounded or square columns, with or without outlines.</li>
 <li>Arrange Home tiles or switch to Sections or Split.</li>
 </ul>
-<a href="images/custom.png"><img src="images/custom.png" width="100%" alt="The main colour picker with light and dark shades and a custom hex colour."></a>
 </td>
 <td width="50%" valign="top">
+<a href="images/pace.png"><img src="images/pace.png" width="100%" alt="Three selected tracks and a second album open in a background tab."></a>
 <h3>Matches your pace</h3>
 <ul>
 <li>Use the arrow keys to move up and down the folder tree.</li>
 <li>Open folders on hover at your preferred speed.</li>
 <li>Ctrl-click a folder to open a tab, then drop files onto it.</li>
 </ul>
-<a href="images/pace.png"><img src="images/pace.png" width="100%" alt="Three selected tracks and a second album open in a background tab."></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="images/notes.png"><img src="images/notes.png" width="100%" alt="An expanded note below Northern Lights with a reminder about the guitar at 1:42."></a>
 <h3>Notes that stay with your files</h3>
 <ul>
 <li>Select a file and jot down what to check next.</li>
 <li>Read the note below the file list or on Home.</li>
 <li>Your original file stays untouched.</li>
 </ul>
-<a href="images/notes.png"><img src="images/notes.png" width="100%" alt="An expanded note below Northern Lights with a reminder about the guitar at 1:42."></a>
 </td>
 <td width="50%" valign="top">
+<a href="images/home.png"><img src="images/home.png" width="100%" alt="Continue working shows saved folder paths and the files selected in each one."></a>
 <h3>Remembers the little things</h3>
 <ul>
 <li>Resume yesterday’s folder path with <strong>Continue working</strong>.</li>
 <li>Return to the same selection and scroll position.</li>
 <li>Keep Downloads newest first and albums alphabetical.</li>
 </ul>
-<a href="images/home.png"><img src="images/home.png" width="100%" alt="Continue working shows saved folder paths and the files selected in each one."></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<a href="images/picker.png"><img src="images/picker.png" width="100%" alt="Quick Picker showing two selected tracks and the Use files button."></a>
 <h3>Quick Picker</h3>
 <ul>
 <li>Enable Quick Picker and keep Foldera running.</li>
 <li>Press <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>P</kbd> in a compatible Open or Upload dialog.</li>
 <li>Select files from your tabs, then confirm in the dialog.</li>
 </ul>
-<a href="images/picker.png"><img src="images/picker.png" width="100%" alt="Quick Picker showing two selected tracks and the Use files button."></a>
 </td>
 <td width="50%" valign="top">
+<a href="images/search.png"><img src="images/search.png" width="100%" alt="Searching for light finds one album and four tracks across its subfolders."></a>
 <h3>Recursive search</h3>
 <ul>
 <li>Press <kbd>Ctrl</kbd> + <kbd>F</kbd> and choose <strong>All levels</strong> to search every subfolder.</li>
 <li>See matches in a column beside your folders.</li>
 <li>Press <kbd>Esc</kbd> to return to your selection.</li>
 </ul>
-<a href="images/search.png"><img src="images/search.png" width="100%" alt="Searching for light finds one album and four tracks across its subfolders."></a>
 </td>
 </tr>
 </table>
@@ -139,7 +139,7 @@ For OneDrive files, hover over the sync icon beside the date. Click **Share** to
 <details>
 <summary><strong>How we tested responsiveness</strong></summary>
 
-We ran the 2.9.2 ARM64 build on a Surface Laptop 7th Edition with a Snapdragon X Elite. After scrolling to file 7,001 in a folder of 10,000 files, a window measuring 836 × 530 logical pixels had 10 row controls. Foldera reads the directory listing and reuses controls as you scroll.
+We ran the 2.9.2 ARM64 build on a Surface Laptop 7th Edition with a Snapdragon X Elite. After scrolling to file 7,001 in a folder of 10,000 files, we counted 24 row controls in the maximised window shown above and 10 in a smaller 836 × 530 window. Foldera reads the directory listing and reuses controls as you scroll.
 
 Switching between two loaded columns took **5.87 ms** at the median over 64 switches. We used a 1280 × 760 window, ten nested folders with 60 local files each and column animations off. This measures activation and layout, excluding directory loading, hover delay and drawing the frame on screen.
 
