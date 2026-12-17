@@ -60,7 +60,7 @@ For the column test, we opened ten nested folders with 60 local files each. Afte
 
 ## Tomorrow, pick up at the same file
 
-Open **Continue working** on the **Bento Home** dashboard and choose *Glass Skies*. Foldera restores your columns, scroll positions and selection. The note about the guitar at 1:42 is still attached to *Northern Lights*.
+Open **Continue working** on the **Home** dashboard and choose *your folder path from yesterday*. Foldera remembers your columns, scroll positions, sort options and selection. The note on the file remain attached.
 
 ![Bento Home shows three saved work sessions, pinned files, most visited files, recent folders, two file notes and activity from the last seven days.](images/home.png)
 
