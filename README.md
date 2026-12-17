@@ -4,7 +4,7 @@
 
 You're six folders deep, one file you need is right in front of you, while the other is three levels back.
 
-In Foldera, that's **one click**. Its **cascading columns** keep the nested folders you came from open side by side. You can switch branches, copy a file or search every subfolder without retracing your steps.
+In Foldera, that's **one click**. Its **automatically resizing, full visibility cascading columns** keep the nested folders you came from open side by side. You can switch branches, copy a file or search every subfolder without retracing your steps.
 
 <p align="center"><strong>Lightweight and responsive</strong> &nbsp; · &nbsp; Native Windows 11 &nbsp; · &nbsp; Keyboard and hover navigation</p>
 
