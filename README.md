@@ -99,9 +99,7 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 </tr>
 </table>
 
-## Why we built Foldera
-
-Four things that slowed us down in other file managers. Your experience will depend on the app and view you use.
+## Why I built Foldera
 
 <table>
 <tr><th width="50%" align="left">Other apps</th><th width="50%" align="left">Foldera</th></tr>
