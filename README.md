@@ -14,10 +14,6 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 </p>
 <p align="center"><sub>Portable ZIP &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/anssariworks/foldera/releases/latest">Release notes and checksums</a></sub></p>
 
-![Foldera in light mode with a blue accent. Midnight Atlas, Studio albums and Glass Skies sit side by side. Northern Lights is selected, with a note below the track list.](images/music-light.png)
-
-Hold <kbd>Ctrl</kbd> and drag *Northern Lights* from the right column onto *Remixes* on the left. You've copied a track two levels back and you're still in *Glass Skies*. Want to browse *Echo Park* next? It's right there in the middle.
-
 ## Eight ways to move faster
 
 <table>
