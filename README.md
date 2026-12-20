@@ -12,7 +12,7 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
   <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-x64.zip"><strong>Download for Intel &amp; AMD · x64</strong></a> &nbsp; &nbsp; &nbsp;
   <a href="https://github.com/anssariworks/foldera/releases/latest/download/Foldera-win-arm64.zip"><strong>Download for Windows on Arm · ARM64</strong></a>
 </p>
-<p align="center"><sub>Portable ZIP &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/anssariworks/foldera/releases/latest">Release notes and checksums</a></sub></p>
+<p align="center"><sub>Portable ZIP &nbsp; · &nbsp; No installer &nbsp; · &nbsp; <a href="https://github.com/anssariworks/foldera/releases/latest">What’s new in 2.9.5 and checksums</a></sub></p>
 
 ## Eight ways to move faster
 
@@ -23,8 +23,8 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <h3>Cascading columns</h3>
 <ul>
 <li>Open a folder and its contents appear on the right.</li>
-<li>Columns resize automatically to fit filenames.</li>
-<li>Collapse parent columns into tabs. Hover to expand them.</li>
+<li>Columns resize to fit filenames and shrink again as names change.</li>
+<li>Fold all inactive columns or just the first two when you reach six.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
@@ -52,7 +52,7 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <h3>Matches your pace</h3>
 <ul>
 <li>Use the arrow keys to move up and down the folder tree.</li>
-<li>Open folders on hover at your preferred speed.</li>
+<li>Hover to preview a folder in the space on the right. Move into the preview to open it.</li>
 <li>Ctrl-click a folder to open a tab, then drop files onto it.</li>
 </ul>
 </td>
@@ -63,15 +63,15 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <h3>Notes that stay with your files</h3>
 <ul>
 <li>Select a file and jot down what to check next.</li>
-<li>Read the note below the file list or on Home.</li>
-<li>Your original file stays untouched.</li>
+<li>Look for the green note icon beside the filename.</li>
+<li>Edit or delete notes directly on Home. The file stays untouched.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
-<a href="images/home.png"><img src="images/home.png" width="100%" alt="Continue working shows saved folder paths and the files selected in each one."></a>
+<a href="images/home.png"><img src="images/home.png" width="100%" alt="Home with six notes down the left side, saved selections in Continue working and pinned files."></a>
 <h3>Remembers the little things</h3>
 <ul>
-<li>Resume yesterday’s folder path with <strong>Continue working</strong>.</li>
+<li>Open a new tab to see Home. Pick up where you left off with <strong>Continue working</strong>.</li>
 <li>Return to the same selection and scroll position.</li>
 <li>Keep Downloads newest first and albums alphabetical.</li>
 </ul>
@@ -125,7 +125,14 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 
 1. Download **x64** for Intel or AMD, or **ARM64** for Snapdragon and other Windows on Arm PCs. Check **Settings → System → About → System type** if you're unsure.
 2. Right-click the ZIP, choose **Extract All** and run **Foldera.exe**. Keep the extracted files together. The runtime is included. Foldera is unsigned, so Windows may show a publisher warning.
-3. Choose a folder in the sidebar and press <kbd>→</kbd> on a subfolder. For instant expansion, go to **Preferences → Layout**, enable **Collapse inactive columns into vertical tabs**, set **Hover delay** to **Instant** and leave column animation off.
+3. Choose a folder in the sidebar. Select a subfolder and press <kbd>→</kbd> to open the next column. Press <kbd>←</kbd> to go back.
+
+### Two ways to navigate a deep folder tree
+
+- **Keep more of the path in view.** Under **Preferences → Columns → Collapse columns**, choose **First two at 6+ columns** or **All inactive columns**. Hover over a folded tab to expand it. Set **Hover delay** to **Instant** for the quickest response.
+- **Look inside before opening.** Under **Preferences → Browsing**, enable **Open folders on hover**. A preview uses empty space on the right, leaving your open columns in place. Move into the preview, click the folder or hold for another 550 ms to open it. If there’s no room for a preview, hold or click.
+
+Turning on one mode turns off the other. Leave both off for standard cascading columns.
 
 <details>
 <summary><strong>Windows integration and OneDrive</strong></summary>
@@ -139,9 +146,7 @@ For OneDrive files, hover over the sync icon beside the date. Click **Share** to
 <details>
 <summary><strong>How we tested responsiveness</strong></summary>
 
-We ran the 2.9.2 ARM64 build on a Surface Laptop 7th Edition with a Snapdragon X Elite. After scrolling to file 7,001 in a folder of 10,000 files, we counted 24 row controls in the maximised window shown above and 10 in a smaller 836 × 530 window. Foldera reads the directory listing and reuses controls as you scroll.
-
-Switching between two loaded columns took **5.87 ms** at the median over 64 switches. We used a 1280 × 760 window, ten nested folders with 60 local files each and column animations off. This measures activation and layout, excluding directory loading, hover delay and drawing the frame on screen.
+We opened a folder of 10,000 local files in Foldera 2.9.5 on Windows 11 ARM64 and scrolled to file 7,001. In the maximised window shown above, Foldera used **24 row controls** to display the visible files and a few nearby rows. Foldera reads the directory listing once and reuses those controls as you scroll.
 
 </details>
 
@@ -156,6 +161,7 @@ Switching between two loaded columns took **5.87 ms** at the median over 64 swit
 | Filter this folder or search all levels | Ctrl + F |
 | Enter a path | Ctrl + L |
 | Open a folder in a background tab | Ctrl-click or middle-click the folder |
+| Save a note on Home or cancel the edit | Ctrl + Enter or Esc |
 | Close a tab or reopen the last one | Middle-click the tab or Ctrl + Shift + T |
 | Copy while dragging | Hold Ctrl |
 | Undo a supported file operation in this session | Ctrl + Z |
@@ -166,7 +172,7 @@ Switching between two loaded columns took **5.87 ms** at the median over 64 swit
 <details>
 <summary><strong>Updates and local data</strong></summary>
 
-Foldera automatically checks GitHub for new releases. **Update available** opens the release page. You decide when to download and install. Change this under **Preferences → Updates**.
+Foldera automatically checks GitHub for new releases. **Update available** opens the release page. You decide when to download and install. Change this under **Preferences → Updates and data**.
 
 Before moving the app, disable any folder-opening, context menu or Win + E integration in the old copy. Close Foldera, extract the new ZIP into a fresh folder and re-enable your integrations there.
 
