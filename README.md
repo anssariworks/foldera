@@ -51,9 +51,9 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <a href="images/pace.png"><img src="images/pace.png" width="100%" alt="Three selected tracks and a second album open in a background tab."></a>
 <h3>Matches your pace</h3>
 <ul>
-<li>Use the arrow keys to move up and down the folder tree.</li>
-<li>Hover to preview a folder in the space on the right. Move into the preview to open it.</li>
-<li>Ctrl-click a folder to open a tab, then drop files onto it.</li>
+<li>Arrow keys and back space move you around.</li>
+<li>Hover-view to preview a folder before opening.</li>
+<li>Edit animation, hover, and scrolling speeds to whatever you like.</li>
 </ul>
 </td>
 </tr>
@@ -62,9 +62,10 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <a href="images/notes.png"><img src="images/notes.png" width="100%" alt="An expanded note below Northern Lights with a reminder about the guitar at 1:42."></a>
 <h3>Notes that stay with your files</h3>
 <ul>
-<li>Select a file and jot down what to check next.</li>
-<li>Look for the green note icon beside the filename.</li>
-<li>Edit or delete notes directly on Home. The file stays untouched.</li>
+<li>Select a file and write down what to remember.</li>
+<li>Notes you add show up on Home and don't get lost.</li>
+<li>Edit or delete notes directly on Home.</li>
+<li>Easily spot a file with a note on it while browsing.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
