@@ -72,10 +72,10 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <a href="images/home.png"><img src="images/home.png" width="100%" alt="Home with six notes down the left side, saved selections in Continue working and pinned files."></a>
 <h3>Remembers the little things</h3>
 <ul>
-<li>Starts you at Home. Pick up where you left off with <strong>Continue working</strong>.</li>
-<li>Returns you to the same position on your branch.</li>
-<li>Keeps files newest first and folders alphabetical.</li>
-<li>Notes up front so you don't forget.</li>
+<li>Starts you where you were last.</li>
+<li>Pick up where you left off with <strong>Continue working</strong>.</li>
+<li>Keeps files newest first and folders alphabetical. If you change the Sorting, foldera remembers.</li>
+<li>Notes appear up front at Home so you don't forget.</li>
 </ul>
 </td>
 </tr>
