@@ -23,8 +23,8 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <h3>Cascading columns</h3>
 <ul>
 <li>Open a folder and its contents appear on the right.</li>
-<li>Columns resize to fit filenames and shrink again as names change.</li>
-<li>Fold all inactive columns or just the first two when you reach six.</li>
+<li>Columns automatically resize to fit.</li>
+<li>Collapsible columns if you need more space.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
@@ -33,7 +33,7 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <ul>
 <li>Scroll through long lists. Foldera draws only nearby rows.</li>
 <li>Foldera used just 24 row controls for the 10,000 files shown here.</li>
-<li>Switch columns instantly with animations off.</li>
+<li>Switch columns instantly with animations off/on.</li>
 </ul>
 </td>
 </tr>
@@ -42,9 +42,9 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <a href="images/custom.png"><img src="images/custom.png" width="100%" alt="The main colour picker with light and dark shades and a custom hex colour."></a>
 <h3>Broadly customisable</h3>
 <ul>
-<li>Pick a main colour and a separate accent.</li>
-<li>Choose rounded or square columns, with or without outlines.</li>
-<li>Arrange Home tiles or switch to Sections or Split.</li>
+<li>Pick a main colour and accent.</li>
+<li>Rounded or square columns, with or without outlines.</li>
+<li>Rearrange Home tiles or switch to Sections or Split.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
@@ -71,9 +71,10 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <a href="images/home.png"><img src="images/home.png" width="100%" alt="Home with six notes down the left side, saved selections in Continue working and pinned files."></a>
 <h3>Remembers the little things</h3>
 <ul>
-<li>Open a new tab to see Home. Pick up where you left off with <strong>Continue working</strong>.</li>
-<li>Return to the same selection and scroll position.</li>
-<li>Keep Downloads newest first and albums alphabetical.</li>
+<li>Starts you at Home. Pick up where you left off with <strong>Continue working</strong>.</li>
+<li>Returns you to the same position on your branch.</li>
+<li>Keeps files newest first and folders alphabetical.</li>
+<li>Notes up front so you don't forget.</li>
 </ul>
 </td>
 </tr>
@@ -104,19 +105,19 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <table>
 <tr><th width="50%" align="left">Other apps</th><th width="50%" align="left">Foldera</th></tr>
 <tr>
-<td valign="top">❌ Long names leave you dragging column edges to see the full filename.</td>
-<td valign="top">✅ Columns adjust to the names inside each folder.</td>
+<td valign="top">❌ None-adjustable columns hides important information.</td>
+<td valign="top">✅ Columns resize to allow you to see everything that matters.</td>
 </tr>
 <tr>
-<td valign="top">❌ A narrow view hides the dates you need to tell two versions apart.</td>
-<td valign="top">✅ Date modified moves below the filename when space gets tight.</td>
+<td valign="top">❌ Forgets who, what, and where you are with every restart.</td>
+<td valign="top">✅ Built to remember you and what you were doing.</td>
 </tr>
 <tr>
-<td valign="top">❌ Opening a different branch means going back through the same folders.</td>
+<td valign="top">❌ Switching to a different branch means going back through the same folders.</td>
 <td valign="top">✅ Click any visible parent column to take a different route.</td>
 </tr>
 <tr>
-<td valign="top">❌ Upload takes you back to Downloads. You’ve already found the file once.</td>
+<td valign="top">❌ File upload takes you back to Downloads when you’ve already found the file once.</td>
 <td valign="top">✅ Use Quick Picker to choose the file from the tab you already have open.</td>
 </tr>
 </table>
