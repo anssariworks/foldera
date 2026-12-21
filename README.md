@@ -73,7 +73,7 @@ In Foldera, that's **one click**. Its **automatically resizing, full visibility 
 <h3>Remembers the little things</h3>
 <ul>
 <li>Starts you where you were last.</li>
-<li>Keeps files newest first and folders alphabetical. If you change the Sorting, foldera remembers.</li>
+<li>Keeps files newest first and folders alphabetical. If you change the sorting, Foldera remembers.</li>
 <li>Notes appear up front at Home so you don't forget.</li>
 </ul>
 </td>
